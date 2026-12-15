@@ -17,7 +17,7 @@ export const profile = {
     "My goal is to build efficient data-driven solutions that create real value for businesses.",
 
   quick: [
-    "🎓 Graduated July 2024 – Computer Science",
+    "🎓 Graduated July 2024 – Artificial Intelligence",
     "🌍 Based in Amman, Jordan",
     "🌐 Interested in AI, Cloud, and Data Engineering"
   ],
